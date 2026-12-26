@@ -1,1 +1,1 @@
-<img src="./art/continuum.gif" width="100%" alt="Chafik Encodex — a thread of light connects a turning trefoil knot, traveling waves, a Lorenz butterfly and a golden-angle spiral.">
+<img src="./art/redline.gif" width="100%" alt="Redline by Chafik Encodex. An armored marine fires digits of π at a charging ASCII monster that bursts into mathematical symbols and reforms.">
